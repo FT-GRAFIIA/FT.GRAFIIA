@@ -3,123 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acalme-se: um estúdio contemplativo de pintura do FT.GRAFIIA.">
     <title>Acalme-se | FT.GRAFIIA</title>
-    <!--GOOGLE FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">    
-    <!--bootstrapsicons-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="acalme-se.css">
 </head>
 <body class="acalme-se-body">
-    
     <header>
         <div class="interface">
             <div class="logo">
-                <a href="index.html">
+                <a href="index.html" aria-label="Voltar para a página inicial">
                     <span class="logo-text">𝖋𝖙.𝖌𝖗𝖆𝖋𝖎𝖎𝖆𓁹</span>
                 </a>
-            </div><!--logo-->
-
-            <nav class="menu-desktop">
+            </div>
+            <nav class="menu-desktop" aria-label="Navegação principal">
                 <ul>
                     <li><a href="index.html#inicio">Início</a></li>
                     <li><a href="index.html#especialidades">Especialidades</a></li>
                     <li><a href="index.html#sobre">Sobre</a></li>
                     <li><a href="index.html#galeria">Fotografias</a></li>
                     <li><a href="videos.html">Vídeos</a></li>
-                    <li><a href="https://www.instagram.com/ft.grafiia?igsh=ZXJramhtZzdjMTBt" target="_blank">Portfólio</a></li> 
+                    <li><a href="https://www.instagram.com/ft.grafiia?igsh=ZXJramhtZzdjMTBt" target="_blank" rel="noreferrer">Portfólio</a></li>
                 </ul>
             </nav>
-
             <div class="btn-contato">
-                <a href="https://www.instagram.com/ft.grafiia/" target="_blank">
-                    <button>Contato</button>
+                <a href="https://www.instagram.com/ft.grafiia/" target="_blank" rel="noreferrer">
+                    <button type="button">Contato</button>
                 </a>
-            </div><!--btn-contato-->
-        </div><!--interface-->
+            </div>
+        </div>
     </header>
 
     <main>
         <section class="calm-hero">
-            <div class="interface">
-                <h1 class="calm-title">Acalme-se.</h1>
-                <p class="calm-subtitle">Desconecte do mundo e dê cor às memórias.</p>
+            <div class="interface calm-hero-inner">
+                <p class="calm-kicker"><span></span> um intervalo para olhar devagar</p>
+                <h1 class="calm-title">Acalme-se<span>.</span></h1>
+                <p class="calm-subtitle">Escolha uma paisagem, encontre uma cor e deixe o tempo se espalhar pelo quadro.</p>
+                <div class="calm-hero-meta" aria-label="Informações do estúdio">
+                    <span><i class="bi bi-brush"></i> pintura livre</span>
+                    <span><i class="bi bi-stars"></i> 10 desenhos autorais</span>
+                    <span><i class="bi bi-download"></i> guardar como PNG</span>
+                </div>
             </div>
         </section>
 
-        <section class="coloring-app">
+        <section class="coloring-app" aria-labelledby="studio-title">
             <div class="interface">
-                <div class="coloring-container">
-                    <!-- Barra de Ferramentas -->
-                    <div class="toolbar">
-                        <div class="palette-container">
-                            <span class="toolbar-label">Escolha uma cor:</span>
-                            <div class="palette" id="palette">
-                                <!-- Cores Douradas -->
-                                <div class="color-swatch active" style="background-color: #D4AF37;" data-color="#D4AF37" title="Dourado"></div>
-                                <div class="color-swatch" style="background-color: #B8860B;" data-color="#B8860B" title="Dourado Escuro"></div>
-                                <!-- Tons de Pôr do Sol -->
-                                <div class="color-swatch" style="background-color: #FF7F50;" data-color="#FF7F50" title="Coral"></div>
-                                <div class="color-swatch" style="background-color: #FF4500;" data-color="#FF4500" title="Laranja Forte"></div>
-                                <div class="color-swatch" style="background-color: #FFD700;" data-color="#FFD700" title="Amarelo Sol"></div>
-                                <!-- Tons de Terra/Marrom -->
-                                <div class="color-swatch" style="background-color: #24140A;" data-color="#24140A" title="Marrom Café"></div>
-                                <div class="color-swatch" style="background-color: #5D4037;" data-color="#5D4037" title="Terra"></div>
-                                <div class="color-swatch" style="background-color: #8D6E63;" data-color="#8D6E63" title="Argila"></div>
-                                <!-- Tons de Azul -->
-                                <div class="color-swatch" style="background-color: #87CEEB;" data-color="#87CEEB" title="Azul Céu"></div>
-                                <div class="color-swatch" style="background-color: #00008B;" data-color="#00008B" title="Azul Profundo"></div>
-                                <div class="color-swatch" style="background-color: #40E0D0;" data-color="#40E0D0" title="Turquesa"></div>
-                                <!-- Tons de Verde -->
-                                <div class="color-swatch" style="background-color: #4CAF50;" data-color="#4CAF50" title="Verde Folha"></div>
-                                <div class="color-swatch" style="background-color: #8BC34A;" data-color="#8BC34A" title="Verde Sertão"></div>
-                                <div class="color-swatch" style="background-color: #2E7D32;" data-color="#2E7D32" title="Verde Escuro"></div>
-                                <!-- Tons de Crepúsculo -->
-                                <div class="color-swatch" style="background-color: #6A1B9A;" data-color="#6A1B9A" title="Roxo Apostólico"></div>
-                                <div class="color-swatch" style="background-color: #F06292;" data-color="#F06292" title="Rosa Alvorecer"></div>
-                                <div class="color-swatch" style="background-color: #E64A19;" data-color="#E64A19" title="Laranja Queimado"></div>
-                                <!-- Tons de Cerâmica -->
-                                <div class="color-swatch" style="background-color: #B22222;" data-color="#B22222" title="Vermelho Tijolo"></div>
-                                <!-- Tons Suaves -->
-                                <div class="color-swatch" style="background-color: #F5F5DC;" data-color="#F5F5DC" title="Bege"></div>
-                                <div class="color-swatch" style="background-color: #E0E0E0;" data-color="#E0E0E0" title="Cinza"></div>
-                                <!-- Preto e Branco -->
-                                <div class="color-swatch" style="background-color: #FFFFFF;" data-color="#FFFFFF" title="Branco"></div>
-                                <div class="color-swatch" style="background-color: #000000;" data-color="#000000" title="Preto"></div>
-                            </div>
-                        </div>
-
-                        <div class="actions">
-                            <button id="resetBtn" class="action-btn"><i class="bi bi-arrow-counterclockwise"></i> Reiniciar</button>
-                            <div class="image-selector">
-                                <span class="toolbar-label">Mudar Desenho:</span>
-                                <div class="selector-btns">
-                                    <button class="select-img active" data-img="arvore">Árvore</button>
-                                    <button class="select-img" data-img="lago">Lago</button>
-                                    <button class="select-img" data-img="ceu">Céu</button>
-                                    <button class="select-img" data-img="igreja">Igreja</button>
-                                    <button class="select-img" data-img="olho">𓁹</button>
-                                    <button class="select-img" data-img="aves">Aves</button>
-                                    <button class="select-img" data-img="canhao">Canhão</button>
-                                    <button class="select-img" data-img="mandacaru">Mandacaru</button>
-                                    <button class="select-img" data-img="serra">Serra</button>
-                                    <button class="select-img" data-img="barco">Barco</button>
-                                </div>
-                            </div>
-                        </div>
+                <div class="studio-intro">
+                    <div>
+                        <p class="section-overline">Estúdio de presença</p>
+                        <h2 id="studio-title">Pinte sem pressa.</h2>
                     </div>
-
-                    <!-- Área do Desenho -->
-                    <div class="drawing-area" id="drawingArea">
-                        <svg id="coloringSVG" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet">
-                            <!-- O conteúdo será injetado via JS -->
-                        </svg>
-                    </div>
+                    <p class="studio-intro-copy">O balde colore as regiões do desenho. O pincel cria marcas por cima. Nada precisa ficar perfeito — só precisa ser seu.</p>
                 </div>
+
+                <div class="coloring-container">
+                    <aside class="art-library" aria-label="Escolher ilustração">
+                        <div class="panel-heading">
+                            <div>
+                                <span class="panel-index">01 / 03</span>
+                                <h3>Escolha o olhar</h3>
+                            </div>
+                            <i class="bi bi-compass"></i>
+                        </div>
+                        <p class="panel-caption">Dez pequenos horizontes para você atravessar.</p>
+                        <div class="selector-btns" id="drawingSelector"></div>
+                        <div class="art-note">
+                            <i class="bi bi-info-circle"></i>
+                            <span>Toque numa região para preenchê-la ou use o pincel para desenhar livremente.</span>
+                        </div>
+                    </aside>
+
+                    <section class="studio-workspace" aria-label="Área de pintura">
+                        <div class="workspace-topline">
+                            <div>
+                                <span class="panel-index">02 / 03</span>
+                                <h3 id="activeDrawingLabel">Árvore</h3>
+                            </div>
+                            <div class="work-status" id="workStatus" role="status" aria-live="polite">Quadro em branco</div>
+                        </div>
+
+                        <div class="drawing-stage surface-paper" id="drawingStage" data-surface="paper">
+                            <div class="stage-grain" aria-hidden="true"></div>
+                            <svg id="coloringSVG" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração para colorir"></svg>
+                            <canvas id="brushCanvas" width="1000" height="760" aria-label="Camada de pintura livre"></canvas>
+                            <div class="stage-vignette" aria-hidden="true"></div>
+                        </div>
+                        <div class="stage-footer">
+                            <span><i class="bi bi-hand-index-thumb"></i> arraste para pintar</span>
+                            <span id="surfaceLabel">Papel creme</span>
+                        </div>
+                    </section>
+
+                    <aside class="studio-controls" aria-label="Ferramentas e acabamento">
+                        <div class="control-section tools-section">
+                            <div class="panel-heading compact">
+                                <div>
+                                    <span class="panel-index">03 / 03</span>
+                                    <h3>Ferramentas</h3>
+                                </div>
+                                <i class="bi bi-sliders2"></i>
+                            </div>
+                            <div class="tool-grid" role="toolbar" aria-label="Ferramentas de pintura">
+                                <button class="tool-btn active" type="button" data-tool="brush" title="Pincel livre">
+                                    <i class="bi bi-brush"></i><span>Pincel</span>
+                                </button>
+                                <button class="tool-btn" type="button" data-tool="fill" title="Preencher região">
+                                    <i class="bi bi-paint-bucket"></i><span>Balde</span>
+                                </button>
+                                <button class="tool-btn" type="button" data-tool="eraser" title="Apagar pinceladas">
+                                    <i class="bi bi-eraser"></i><span>Borracha</span>
+                                </button>
+                            </div>
+                            <div class="range-control">
+                                <div class="range-label"><label for="brushSize">Espessura</label><output id="brushSizeValue">24 px</output></div>
+                                <input id="brushSize" type="range" min="4" max="90" value="24">
+                            </div>
+                            <div class="range-control">
+                                <div class="range-label"><label for="brushOpacity">Opacidade</label><output id="brushOpacityValue">82%</output></div>
+                                <input id="brushOpacity" type="range" min="10" max="100" value="82">
+                            </div>
+                        </div>
+
+                        <div class="control-section climate-section">
+                            <div class="section-label-row"><span>Climas</span><span class="micro-copy">5 tons cada</span></div>
+                            <div class="climate-tabs" id="climateTabs" role="tablist" aria-label="Paletas de cor"></div>
+                            <div class="palette" id="palette" aria-label="Cores da paleta selecionada"></div>
+                            <p class="selected-color-name" id="selectedColorName">Dourado antigo</p>
+                        </div>
+
+                        <div class="control-section surface-section">
+                            <div class="section-label-row"><span>Superfície</span><span class="micro-copy">o clima do papel</span></div>
+                            <div class="surface-options" id="surfaceOptions">
+                                <button class="surface-btn active" type="button" data-surface="paper"><span class="surface-swatch paper-swatch"></span><span>Pergaminho</span></button>
+                                <button class="surface-btn" type="button" data-surface="white"><span class="surface-swatch white-swatch"></span><span>Clássico</span></button>
+                                <button class="surface-btn" type="button" data-surface="night"><span class="surface-swatch night-swatch"></span><span>Noturno</span></button>
+                            </div>
+                        </div>
+
+                        <div class="control-section quiet-section">
+                            <div class="quiet-actions">
+                                <button class="quiet-btn" type="button" id="soundToggle" aria-pressed="false"><i class="bi bi-volume-mute"></i><span>Som: mudo</span></button>
+                                <button class="quiet-btn" type="button" id="breathingToggle" aria-pressed="false"><i class="bi bi-wind"></i><span>Respiração calma</span></button>
+                            </div>
+                            <div class="breathing-orb" id="breathingOrb" aria-hidden="true"><span></span><strong id="breathingText">pausa</strong></div>
+                        </div>
+
+                        <div class="studio-actions">
+                            <button class="action-btn secondary" type="button" id="undoBtn" disabled><i class="bi bi-arrow-counterclockwise"></i><span>Desfazer</span><kbd>⌘ Z</kbd></button>
+                            <button class="action-btn secondary" type="button" id="redoBtn" disabled><i class="bi bi-arrow-clockwise"></i><span>Refazer</span></button>
+                            <button class="action-btn secondary" type="button" id="resetBtn"><i class="bi bi-arrow-repeat"></i><span>Reiniciar</span></button>
+                            <button class="action-btn primary" type="button" id="saveBtn"><i class="bi bi-download"></i><span>Guardar obra</span></button>
+                        </div>
+                    </aside>
+                </div>
+
+                <div class="studio-footnote">
+                    <span><i class="bi bi-shield-check"></i> sua obra fica no seu navegador até você decidir guardar</span>
+                    <span id="historyLabel">1 momento guardado</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="calm-quote" aria-label="Mensagem de pausa">
+            <div class="interface">
+                <span class="quote-mark">“</span>
+                <p>Enquanto a mão colore, o mundo pode esperar.</p>
+                <span class="quote-author">— ft.grafiia</span>
             </div>
         </section>
     </main>
@@ -127,18 +182,28 @@
     <footer>
         <div class="interface">
             <div class="flex">
-                <div class="logo-footer">
-                    <span class="logo-text">𝖋𝖙.𝖌𝖗𝖆𝖋𝖎𝖎𝖆𓁹</span>
-                </div>
-                <div class="txt-footer">
-                    <p>&copy; 2026 Ft.grafiia. Todos os direitos reservados.</p>
-                </div>
-                <div class="social-footer">
-                    <a href="https://www.instagram.com/ft.grafiia/" target="_blank"><i class="bi bi-instagram"></i></a>
-                </div>
+                <div class="logo-footer"><span class="logo-text">𝖋𝖙.𝖌𝖗𝖆𝖋𝖎𝖎𝖆𓁹</span></div>
+                <div class="txt-footer"><p>&copy; 2026 Ft.grafiia. Todos os direitos reservados.</p></div>
+                <div class="social-footer"><a href="https://www.instagram.com/ft.grafiia/" target="_blank" rel="noreferrer" aria-label="Instagram do FT.GRAFIIA"><i class="bi bi-instagram"></i></a></div>
             </div>
         </div>
     </footer>
+
+    <dialog class="export-dialog" id="exportDialog">
+        <form method="dialog" class="export-card" id="exportForm">
+            <button class="dialog-close" type="button" id="closeExport" aria-label="Fechar">&times;</button>
+            <p class="section-overline">Guardar um instante</p>
+            <h2>Sua obra merece um nome.</h2>
+            <label for="artTitleInput">Título ou frase curta <span>(opcional)</span></label>
+            <input id="artTitleInput" type="text" maxlength="54" placeholder="ex.: silêncio depois da chuva" autocomplete="off">
+            <fieldset>
+                <legend>Formato da imagem</legend>
+                <label class="ratio-option"><input type="radio" name="exportRatio" value="square" checked><span>Quadrado <small>1080 × 1080</small></span></label>
+                <label class="ratio-option"><input type="radio" name="exportRatio" value="portrait"><span>Retrato <small>1080 × 1350</small></span></label>
+            </fieldset>
+            <button class="action-btn primary export-confirm" type="submit"><i class="bi bi-download"></i> Baixar PNG</button>
+        </form>
+    </dialog>
 
     <script src="acalme-se.js"></script>
 </body>
