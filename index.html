@@ -561,19 +561,24 @@
 
     <!-- MINI-PLAYER FLUTUANTE - SADE ADU VIBE -->
     <div class="music-player" id="musicPlayer">
-        <button class="music-toggle" id="musicToggle" onclick="togglePlayer()">
+        <button class="music-toggle" id="musicToggle" type="button" aria-expanded="false" aria-controls="musicPanel" aria-label="Abrir player Spotify">
             <i class="bi bi-music-note-beamed" id="musicIcon"></i>
         </button>
-        <div class="music-panel" id="musicPanel">
+        <div class="music-panel" id="musicPanel" role="dialog" aria-label="ATIVE A VIBE" aria-hidden="true">
             <div class="music-header">
                 <span class="music-vibe">ATIVE A VIBE</span>
                 <span class="music-genre">Sade Adu & Chill</span>
             </div>
-            <iframe id="spotifyEmbed" style="border-radius:12px; border:none;" 
-                src="" 
+            <iframe id="spotifyEmbed" class="spotify-embed"
+                src="about:blank" data-src="https://open.spotify.com/embed/playlist/541hBdK4wuDCZvyr797UFe?utm_source=generator&amp;theme=0"
                 width="280" height="152" 
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
-                loading="lazy"></iframe>
+                title="Playlist Sade Adu e Chill do FT.GRAFIIA"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share"
+                allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <div class="music-fallback" id="spotifyFallback">
+                <span id="spotifyStatus" aria-live="polite">Se o player não iniciar, abra a playlist no Spotify.</span>
+                <a href="https://open.spotify.com/playlist/541hBdK4wuDCZvyr797UFe" target="_blank" rel="noopener noreferrer">Abrir no Spotify <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
             <div class="music-footer">
                 <span>Powered by Spotify</span>
             </div>
