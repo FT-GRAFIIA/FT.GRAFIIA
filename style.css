@@ -1125,8 +1125,26 @@ section.galeria-imersiva::before {
     }
 
     .music-panel iframe {
-        width: 230px !important;
-        height: 130px !important;
+        width: 100% !important;
+        height: 152px !important;
+        min-height: 152px;
+        touch-action: manipulation;
+    }
+
+    .music-fallback {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .music-fallback a {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        min-height: 42px;
+        padding: 9px 12px;
+        border: 1px solid rgba(184, 134, 11, 0.45);
+        border-radius: 8px;
+        background: rgba(184, 134, 11, 0.12);
     }
 }
 
@@ -1145,8 +1163,9 @@ section.galeria-imersiva::before {
     }
 
     .music-panel iframe {
-        width: 220px !important;
-        height: 120px !important;
+        width: 100% !important;
+        height: 152px !important;
+        min-height: 152px;
     }
 }
 
