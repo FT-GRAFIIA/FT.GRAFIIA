@@ -875,11 +875,9 @@ section.galeria-imersiva::before {
     font-weight: 700;
     font-size: 28px;
     letter-spacing: 2px;
-    background: linear-gradient(135deg, #FFD700, #FFA500, #DAA520);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    text-shadow: none;
+    color: #D4AF37;
+    -webkit-text-fill-color: #D4AF37;
+    background: none;
     filter: drop-shadow(0 0 8px rgba(184, 134, 11, 0.4));
 }
 
