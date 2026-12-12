@@ -31,186 +31,184 @@
         arvore: {
             name: 'Árvore', icon: 'bi bi-tree', label: 'Árvore — raízes do silêncio',
             svg: scene(`
-                ${paintable('path', 'd="M0 490 Q150 426 300 463 T600 448 T1000 470 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M0 558 Q210 505 410 548 T1000 530 L1000 760 L0 760 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M415 760 C425 654 417 523 447 397 C456 360 477 345 496 363 C513 379 510 424 508 467 C503 565 535 654 552 760 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M455 464 C409 419 359 372 286 328 L307 298 C374 335 433 367 478 407 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M491 418 C556 366 620 326 709 291 L730 328 C637 363 574 408 516 455 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M462 390 C431 324 416 267 423 196 C427 151 455 122 488 124 C520 126 535 158 528 203 C517 273 507 326 490 391 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M435 315 C371 295 311 265 268 222 C243 198 242 165 266 146 C291 126 323 137 347 165 C384 207 414 252 454 302 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M521 316 C589 290 653 258 701 213 C725 190 726 159 704 139 C680 117 648 130 620 158 C582 197 548 248 505 303 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M410 286 C364 252 339 214 345 179 C351 144 380 124 411 137 C441 149 453 183 449 222 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M548 285 C594 249 622 210 617 175 C612 140 583 120 552 134 C522 148 509 182 513 222 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M455 722 C423 697 381 675 335 670 L353 646 C397 651 439 666 478 693 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M513 710 C565 677 612 663 667 660 L676 688 C618 693 575 707 526 739 Z" stroke-width="5"')}
-                ${detail('path', 'd="M466 438 Q483 468 472 520 T483 622 M494 435 Q478 489 495 548 T500 676 M457 222 Q486 241 516 217 M313 189 Q342 203 374 191 M631 191 Q665 204 692 184" stroke-width="5"')}
-                ${detail('path', 'd="M58 579 Q106 560 150 573 M792 568 Q840 549 902 563 M182 620 l28 -7 M732 629 l35 4" stroke-width="4"')}
+                ${paintable('path', 'd="M0 585 Q180 548 358 574 T690 566 T1000 580 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M420 760 C430 672 425 575 440 487 C446 451 460 420 480 392 C498 418 510 449 510 493 C510 578 534 675 557 760 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M457 492 C419 445 367 407 291 374 L313 341 C386 369 443 407 486 451 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M493 456 C545 407 612 365 704 334 L728 369 C633 402 566 447 516 495 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M471 420 C444 360 429 286 439 211 C444 174 462 151 486 150 C511 150 528 177 526 216 C520 293 506 360 491 426 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M436 351 C382 333 325 301 278 256 C252 231 252 198 273 177 C294 155 328 162 355 188 C398 231 428 281 454 337 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M522 349 C579 330 647 296 700 249 C727 225 728 192 707 171 C684 148 651 158 623 185 C579 226 548 278 504 337 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M424 287 C387 250 368 211 377 179 C386 148 414 137 437 153 C459 169 466 204 456 242 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M548 285 C589 248 610 207 602 176 C594 146 566 137 543 154 C520 171 513 205 522 243 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M454 730 Q401 687 342 679 L357 649 Q420 655 482 699 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M510 710 Q570 668 654 660 L673 689 Q587 699 528 740 Z" stroke-width="6"')}
+                ${detail('path', 'd="M466 442 Q487 482 470 535 T487 642 M499 442 Q479 500 500 560 T511 684 M450 236 Q480 256 513 231 M303 216 Q337 232 370 216 M634 215 Q668 229 700 207" stroke-width="5"')}
+                ${detail('path', 'd="M75 617 Q142 594 208 613 M776 610 Q850 589 925 608 M201 694 l34 -8 M716 687 l40 5" stroke-width="4"')}
             `)
         },
         lago: {
             name: 'Lago', icon: 'bi bi-water', label: 'Lago — espelho do céu',
             svg: scene(`
-                ${paintable('path', 'd="M0 312 Q104 252 208 285 T395 276 Q488 228 578 277 T767 263 Q883 236 1000 290 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 386 Q138 344 283 370 T548 348 T790 360 T1000 340 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M0 394 Q250 377 500 397 T1000 390 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M0 502 Q165 470 332 491 T643 478 T1000 500 L1000 760 L0 760 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M0 628 Q177 588 366 618 T715 603 T1000 628 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M62 338 C70 285 87 245 108 218 C126 252 133 295 130 344 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M97 356 C116 301 144 270 171 244 C175 296 163 337 127 373 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M883 370 C891 312 911 272 935 236 C954 284 954 330 929 376 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M928 368 C954 317 975 294 1000 276 L1000 385 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M62 657 Q202 631 333 655 L309 690 Q183 666 46 697 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M711 656 Q846 623 994 655 L1000 708 Q842 680 724 702 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M676 121 Q730 77 795 123 Q850 88 902 136 Q934 162 915 196 L666 196 Q647 158 676 121 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M130 150 Q184 110 236 148 Q278 119 324 161 Q348 185 331 210 L122 210 Q106 179 130 150 Z" stroke-width="5"')}
-                ${detail('path', 'd="M168 430 Q260 414 348 431 M430 463 Q530 445 629 462 M706 424 Q800 411 893 425 M239 538 Q332 524 413 539 M560 574 Q657 557 744 570 M88 401 Q160 389 226 399" stroke-width="5"')}
-                ${detail('path', 'd="M102 366 l-18 32 m53 -32 l19 36 M930 373 l-19 37 m47 -40 l19 33" stroke-width="3"')}
+                ${paintable('path', 'd="M0 0 H1000 V292 Q872 265 758 294 T512 278 T261 296 T0 276 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 315 L126 211 L225 286 L359 170 L506 291 L637 205 L786 300 L900 224 L1000 292 L1000 384 Q835 365 680 382 T360 374 T0 391 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 388 Q170 365 338 386 T678 379 T1000 389 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 535 Q170 500 338 527 T674 515 T1000 532 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 670 Q185 632 374 660 T707 648 T1000 670 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M82 382 C89 331 104 285 125 250 C149 291 153 342 139 394 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M119 395 C143 344 170 309 199 282 C201 335 181 382 143 414 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M865 405 C884 346 910 303 940 267 C960 321 952 373 920 415 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M915 405 C944 354 970 322 1000 305 L1000 428 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M676 128 Q728 83 785 125 Q843 88 900 136 Q930 160 912 197 L670 197 Q650 164 676 128 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M126 135 Q181 94 235 136 Q279 107 325 153 Q350 177 331 211 L120 211 Q103 174 126 135 Z" stroke-width="5"')}
+                ${detail('path', 'd="M41 430 Q170 410 296 430 M376 461 Q500 440 634 460 M713 428 Q837 406 963 428 M166 541 Q284 519 411 539 M548 578 Q675 555 805 575 M81 403 Q151 394 218 403" stroke-width="5"')}
+                ${detail('path', 'd="M101 394 l-21 37 m59 -37 l22 39 M934 411 l-22 39 m55 -43 l22 36" stroke-width="3"')}
             `)
         },
         ceu: {
             name: 'Céu', icon: 'bi bi-cloud-sun', label: 'Céu — o espaço entre as coisas',
             svg: scene(`
-                ${paintable('path', 'd="M0 520 Q120 460 250 493 T500 477 T760 496 T1000 464 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 611 Q150 560 302 589 T600 576 T1000 597 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M84 223 C72 170 121 136 175 155 C191 91 283 81 317 139 C367 116 424 149 420 201 C418 228 396 246 365 251 L121 251 C101 247 88 239 84 223 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M574 332 C560 287 597 251 643 258 C658 204 728 194 762 239 C812 214 879 250 876 302 C874 333 849 352 814 357 L612 357 C592 354 579 347 574 332 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M710 112 C710 75 739 46 775 46 C812 46 842 75 842 112 C842 156 803 188 775 209 C748 188 710 156 710 112 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M778 46 L778 15 M729 71 L707 48 M829 71 L851 48 M713 116 L681 116 M841 116 L873 116 M735 167 L711 192 M820 167 L844 192" stroke-width="7"')}
-                ${paintable('path', 'd="M0 652 Q192 616 378 643 T710 627 T1000 647 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${detail('path', 'd="M119 198 Q157 183 191 198 M222 184 Q260 169 292 184 M632 302 Q670 285 704 302 M742 288 Q778 273 812 289 M157 554 Q249 532 330 548 M776 531 Q858 516 936 535" stroke-width="4"')}
-                ${detail('path', 'd="M500 93 Q521 75 542 93 Q563 75 584 93 M370 344 Q395 323 420 344" stroke-width="4"')}
+                ${paintable('path', 'd="M0 0 H1000 V525 Q822 493 662 514 T330 503 T0 533 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 525 Q158 468 309 503 T620 490 T1000 474 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 650 Q170 607 352 638 T694 625 T1000 642 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M88 227 C72 176 118 140 171 157 C190 98 277 82 315 140 C367 115 429 150 423 204 C420 235 395 253 359 257 L124 257 C103 252 90 243 88 227 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M567 334 C553 288 590 254 639 260 C654 207 727 193 764 241 C814 215 881 249 879 303 C877 336 850 356 812 360 L607 360 C586 355 571 349 567 334 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M730 111 C730 72 758 45 793 45 C831 45 856 75 856 113 C856 157 817 191 793 211 C767 190 730 157 730 111 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M780 45 L780 12 L806 12 L806 45 M741 72 L713 46 L730 29 L758 57 M843 72 L871 46 L854 29 L826 57 M730 116 L688 116 L688 91 L730 91 M856 116 L898 116 L898 91 L856 91" stroke-width="6"')}
+                ${detail('path', 'd="M119 200 Q158 185 195 200 M226 186 Q262 172 299 186 M625 302 Q664 286 704 302 M742 289 Q779 274 818 291 M148 566 Q246 541 335 557 M777 543 Q867 520 948 540" stroke-width="4"')}
+                ${detail('path', 'd="M493 94 Q515 76 538 94 Q560 76 583 94 M365 348 Q392 325 420 348" stroke-width="4"')}
             `)
         },
         igreja: {
             name: 'Igreja', icon: 'bi bi-building', label: 'Igreja — pedra, sino e memória',
             svg: scene(`
-                ${paintable('path', 'd="M0 623 Q213 585 410 613 T1000 606 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M218 610 L246 322 L339 322 L354 610 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M661 610 L675 322 L768 322 L796 610 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M228 323 L293 218 L357 323 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M660 323 L722 218 L784 323 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M301 610 L301 351 L699 351 L699 610 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M284 351 L716 351 L680 303 L320 303 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M385 610 L385 515 Q500 408 615 515 L615 610 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M443 610 L443 507 Q500 458 557 507 L557 610 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M270 425 L312 388 L352 425 L337 489 L287 489 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M648 425 L688 388 L730 425 L714 489 L664 489 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M464 277 Q500 240 536 277 L525 315 L475 315 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M486 218 L486 177 L514 177 L514 218 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M466 178 L500 126 L534 178 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M500 128 L500 83 M477 103 L523 103" stroke-width="6"')}
-                ${paintable('path', 'd="M326 617 L674 617 L704 657 L296 657 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M278 670 L722 670 L749 706 L251 706 Z" stroke-width="5"')}
-                ${detail('path', 'd="M294 334 L290 564 M725 334 L732 564 M412 366 L412 456 M588 366 L588 456 M480 277 L520 277" stroke-width="4"')}
-                ${detail('path', 'd="M116 643 l25 -21 l25 21 M842 635 l26 -24 l25 24" stroke-width="5"')}
+                ${paintable('path', 'd="M0 625 Q204 587 408 615 T1000 608 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M238 611 L251 327 L344 327 L356 611 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M654 611 L666 327 L759 327 L775 611 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M226 329 L297 205 L368 329 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M645 329 L713 205 L783 329 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M299 611 L299 354 L701 354 L701 611 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M278 354 L722 354 L685 299 L315 299 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M379 611 L379 516 Q500 403 621 516 L621 611 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M440 611 L440 510 Q500 454 560 510 L560 611 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M270 434 Q311 390 352 434 L344 494 L278 494 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M648 434 Q688 390 729 434 L721 494 L656 494 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M465 284 Q500 244 535 284 L525 318 L475 318 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M484 211 H516 V165 H484 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M463 166 L500 111 L537 166 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M500 113 V66 M476 90 H524" stroke-width="6"')}
+                ${paintable('path', 'd="M325 617 H675 L707 659 H293 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M276 672 H724 L752 710 H248 Z" stroke-width="5"')}
+                ${detail('path', 'd="M294 340 L288 568 M724 340 L733 568 M411 369 V456 M589 369 V456 M480 284 H520" stroke-width="4"')}
+                ${detail('path', 'd="M112 648 l27 -24 l27 24 M840 640 l28 -26 l28 26" stroke-width="5"')}
             `)
         },
         aves: {
             name: 'Aves', icon: 'bi bi-feather', label: 'Aves — quando o horizonte chama',
             svg: scene(`
-                ${paintable('path', 'd="M0 476 Q126 421 256 449 T514 438 T760 455 T1000 424 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 576 Q183 534 360 566 T700 549 T1000 574 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M119 142 C112 104 137 75 169 78 C201 81 216 113 207 146 C198 180 171 207 153 222 C142 204 123 178 119 142 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M122 145 C77 126 46 101 28 72 C68 73 105 85 139 109 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M205 144 C249 121 281 96 300 65 C261 68 223 80 189 109 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M415 234 C409 205 429 182 454 185 C480 188 494 214 487 240 C480 269 459 291 445 303 C435 289 419 263 415 234 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M418 237 C380 221 355 201 340 176 C372 177 401 187 432 207 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M485 237 C520 219 544 198 558 173 C528 176 501 185 475 206 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M709 122 C704 99 720 81 740 83 C761 86 772 106 767 128 C761 151 746 168 734 179 C725 167 712 143 709 122 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M711 126 C682 114 662 99 651 80 C675 82 696 90 720 106 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M765 126 C791 113 809 97 820 77 C798 80 778 87 758 104 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M0 622 Q175 586 345 617 T681 604 T1000 624 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M820 441 C842 400 854 362 857 319 C888 349 899 393 890 446 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M862 429 C885 389 909 360 938 344 C941 384 919 425 882 452 Z" stroke-width="5"')}
-                ${detail('path', 'd="M62 530 Q126 500 188 522 M231 500 Q291 477 347 500 M702 506 Q774 482 839 503 M119 638 l-22 43 M151 631 l-6 50 M906 630 l-20 49 M941 633 l8 43" stroke-width="4"')}
+                ${paintable('path', 'd="M0 0 H1000 V475 Q820 444 657 464 T323 452 T0 488 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 480 Q156 430 315 464 T630 448 T1000 430 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 594 Q173 548 354 578 T704 564 T1000 583 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M122 151 C112 115 134 83 168 82 C203 81 222 113 212 149 C203 181 176 204 154 222 C139 204 127 180 122 151 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M131 145 Q77 127 36 87 Q91 83 151 111 L168 133 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M199 143 Q253 122 293 79 Q238 84 180 112 L162 133 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M414 241 C407 212 426 188 452 188 C479 188 497 213 490 242 C483 269 461 291 445 305 C431 288 419 267 414 241 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M423 236 Q379 221 345 184 Q390 185 439 211 L451 228 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M480 236 Q523 219 559 180 Q515 182 469 210 L456 228 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M713 131 C707 107 722 87 744 87 C766 87 780 106 774 130 C768 151 751 169 736 181 C725 166 716 148 713 131 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M720 126 Q681 113 654 84 Q692 87 730 108 L741 119 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M766 126 Q804 113 829 82 Q793 86 756 108 L746 119 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M817 445 C839 403 851 363 854 319 C884 350 897 397 887 449 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M859 432 C884 392 910 359 941 342 C941 386 918 426 879 454 Z" stroke-width="5"')}
+                ${detail('path', 'd="M60 543 Q126 512 190 534 M235 511 Q294 487 350 511 M700 518 Q773 491 844 513 M119 653 l-22 43 M151 646 l-6 51 M906 644 l-20 50 M941 647 l8 46" stroke-width="4"')}
             `)
         },
         canhao: {
             name: 'Canhão', icon: 'bi bi-shield', label: 'Canhão — ferro que guarda histórias',
             svg: scene(`
-                ${paintable('path', 'd="M0 577 Q170 531 349 559 T684 548 T1000 577 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M160 623 L276 534 L500 534 L606 623 L572 666 L190 666 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M244 515 L302 456 L519 456 L580 515 L552 549 L268 549 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M309 455 C324 415 360 394 410 390 L763 302 L790 384 L441 485 C388 496 339 485 309 455 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M728 310 L798 286 L852 309 L850 366 L783 392 L733 371 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M782 294 Q848 273 894 305 L889 357 Q841 381 785 383 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M214 611 C214 535 274 475 350 475 C426 475 486 535 486 611 C486 687 426 744 350 744 C274 744 214 687 214 611 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M278 611 C278 571 310 539 350 539 C390 539 422 571 422 611 C422 651 390 683 350 683 C310 683 278 651 278 611 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M350 475 L350 539 M350 683 L350 744 M214 611 L278 611 M422 611 L486 611" stroke-width="6"')}
-                ${paintable('path', 'd="M196 635 L139 676 L173 707 L238 661 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M491 641 L553 683 L526 718 L460 668 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M81 692 L156 680 L220 707 L202 735 L106 730 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M789 213 Q820 180 851 213 Q882 180 913 213 L913 242 L789 242 Z" stroke-width="5"')}
-                ${detail('path', 'd="M331 433 Q392 448 452 427 M476 412 L690 353 M548 475 L577 509 M267 581 L290 552 M403 582 L425 557 M305 691 L283 718 M396 691 L419 718" stroke-width="4"')}
+                ${paintable('path', 'd="M0 596 Q170 551 350 580 T690 568 T1000 590 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M190 594 L274 522 H584 L662 594 L626 648 H224 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M244 523 L302 468 H553 L611 523 L578 559 H276 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M302 466 Q323 423 379 408 L748 304 L778 389 L424 493 Q348 501 302 466 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M730 314 L796 286 L850 307 L849 372 L788 398 L735 377 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M785 291 Q846 270 898 302 L894 362 Q840 388 786 385 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M213 625 A139 139 0 1 0 491 625 A139 139 0 1 0 213 625 Z M276 625 A76 76 0 1 0 428 625 A76 76 0 1 0 276 625 Z" fill-rule="evenodd" stroke-width="8"')}
+                ${paintable('path', 'd="M348 486 V549 M348 701 V764 M209 625 H272 M424 625 H487" stroke-width="6"')}
+                ${paintable('path', 'd="M192 648 L130 686 L166 722 L238 676 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M496 656 L560 695 L529 731 L459 683 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M783 218 Q820 180 857 218 Q894 181 929 218 L929 249 H783 Z" stroke-width="5"')}
+                ${detail('path', 'd="M327 442 Q385 458 450 435 M474 420 L691 359 M535 486 L573 520 M268 593 L291 559 M404 594 L429 562 M304 713 L280 742 M399 714 L425 742" stroke-width="4"')}
             `)
         },
         mandacaru: {
             name: 'Mandacaru', icon: 'bi bi-flower1', label: 'Mandacaru — flores no chão seco',
             svg: scene(`
-                ${paintable('path', 'd="M0 635 Q162 600 314 622 T612 611 T1000 632 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M386 670 L386 258 Q390 214 429 205 Q469 205 478 253 L478 670 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M387 492 L322 492 Q278 486 275 444 L275 342 Q280 306 314 305 Q349 305 354 343 L354 403 L387 403 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M477 401 L550 401 L550 301 Q555 267 590 267 Q625 267 630 304 L630 441 Q622 490 581 499 L477 499 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M398 244 Q405 184 431 158 Q458 180 466 244 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M540 274 Q550 218 579 190 Q608 216 616 274 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M267 343 Q276 303 300 279 Q326 304 331 343 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M396 170 Q431 120 466 170 L457 202 L405 202 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M548 200 Q580 149 614 200 L606 231 L555 231 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M84 694 l54 -39 l71 9 l27 39 l-74 25 l-70 -12 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M700 700 l62 -44 l74 17 l21 43 l-79 23 l-68 -15 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M269 635 l28 -24 l29 26 l-12 29 l-38 0 Z" stroke-width="4"')}
-                ${detail('path', 'd="M416 250 L416 633 M445 246 L445 639 M300 338 L300 449 M580 300 L580 453 M348 536 Q375 522 387 540 M480 541 Q507 525 531 542" stroke-width="3"')}
-                ${detail('path', 'd="M126 677 l17 -19 M168 690 l20 -23 M745 685 l18 -18 M800 702 l19 -24" stroke-width="4"')}
+                ${paintable('path', 'd="M0 643 Q170 608 327 632 T654 620 T1000 642 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M379 690 V267 Q382 217 430 207 Q478 217 481 267 V690 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M381 500 H320 Q274 491 274 445 V350 Q276 310 313 307 Q350 310 353 350 V414 H381 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M480 416 H552 V311 Q555 270 594 270 Q633 273 635 312 V445 Q629 493 579 501 H480 Z" stroke-width="8"')}
+                ${paintable('path', 'd="M395 260 Q402 199 431 165 Q461 199 468 260 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M543 283 Q551 224 582 190 Q613 224 621 283 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M268 350 Q276 304 302 278 Q329 304 337 350 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M397 172 Q431 122 466 172 L458 207 H405 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M548 203 Q581 151 614 203 L606 237 H556 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M84 704 L141 658 L216 671 L242 714 L168 742 L96 731 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M698 708 L762 660 L841 680 L862 723 L779 746 L713 733 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M266 652 L298 620 L331 650 L317 687 H277 Z" stroke-width="4"')}
+                ${detail('path', 'd="M414 265 V649 M446 260 V651 M300 351 V452 M583 312 V461 M344 539 Q365 522 383 540 M484 543 Q509 525 535 543" stroke-width="3"')}
+                ${detail('path', 'd="M124 686 l18 -21 M170 699 l21 -26 M742 693 l19 -22 M801 710 l20 -27" stroke-width="4"')}
             `)
         },
         serra: {
             name: 'Serra', icon: 'bi bi-triangle', label: 'Serra — caminho entre camadas',
             svg: scene(`
-                ${paintable('path', 'd="M0 400 L126 284 L227 355 L363 191 L515 349 L646 224 L808 371 L905 294 L1000 370 L1000 760 L0 760 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M0 505 L137 403 L259 462 L400 325 L538 449 L666 358 L803 472 L913 397 L1000 442 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 622 L170 533 L331 594 L474 491 L641 584 L788 515 L1000 603 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M0 700 Q187 650 362 684 T702 678 T1000 693 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M463 760 C492 705 507 645 522 588 C539 528 561 489 594 447 C596 500 611 546 628 594 C649 655 679 707 716 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M357 690 Q385 652 420 642 Q453 654 470 690 L462 720 L365 720 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M738 662 Q773 616 808 611 Q843 625 859 665 L846 700 L751 699 Z" stroke-width="5"')}
-                ${detail('path', 'd="M126 284 l31 39 l-45 -9 M363 191 l37 53 l-56 -18 M646 224 l40 53 l-56 -19 M905 294 l27 38 l-42 -16" stroke-width="5"')}
-                ${detail('path', 'd="M80 570 Q126 538 176 564 M202 614 Q242 585 283 603 M815 557 Q859 534 908 557 M100 738 l-12 -35 M130 734 l5 -42 M902 731 l-12 -38 M933 730 l8 -35" stroke-width="4"')}
+                ${paintable('path', 'd="M0 0 H1000 V397 L905 313 L806 383 L646 236 L516 354 L366 206 L228 364 L128 292 L0 409 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 501 L138 398 L260 464 L399 324 L540 453 L668 358 L805 476 L915 398 L1000 446 L1000 760 L0 760 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M0 628 L170 536 L332 600 L474 495 L643 589 L790 520 L1000 608 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 704 Q186 654 365 690 T705 681 T1000 698 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M454 760 Q491 700 513 625 Q537 532 590 452 Q592 531 625 620 Q648 701 715 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M351 694 Q386 652 424 645 Q459 656 477 696 L466 728 H361 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M735 668 Q771 620 811 614 Q849 628 865 669 L851 705 H748 Z" stroke-width="5"')}
+                ${detail('path', 'd="M128 292 l31 39 l-45 -9 M366 206 l38 54 l-58 -18 M646 236 l41 54 l-58 -19 M905 313 l29 39 l-44 -16" stroke-width="5"')}
+                ${detail('path', 'd="M76 573 Q127 539 180 568 M201 617 Q244 587 286 607 M814 561 Q862 534 913 560 M101 740 l-13 -38 M132 736 l6 -44 M901 734 l-12 -40 M935 734 l9 -37" stroke-width="4"')}
             `)
         },
         barco: {
             name: 'Barco', icon: 'bi bi-sailboat', label: 'Barco — partir também é respirar',
             svg: scene(`
-                ${paintable('path', 'd="M0 417 Q139 379 283 406 T545 395 T780 410 T1000 389 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 574 Q168 534 337 562 T667 548 T1000 573 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M198 500 L803 500 L743 611 Q691 662 503 672 Q314 662 258 611 Z" stroke-width="9"')}
-                ${paintable('path', 'd="M254 518 Q499 563 748 518 L716 591 Q638 625 504 632 Q365 625 287 591 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M491 500 L491 126 L515 126 L515 500 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M491 143 L284 431 L491 431 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M515 153 L741 436 L515 436 Z" stroke-width="7"')}
-                ${paintable('path', 'd="M289 502 L141 657 L169 678 L340 530 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M717 504 L856 658 L829 681 L669 530 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M426 178 Q500 125 574 178 L553 213 L447 213 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M88 218 Q129 178 177 211 Q222 176 266 222 Q290 246 272 273 L92 273 Q72 247 88 218 Z" stroke-width="5"')}
-                ${detail('path', 'd="M37 457 Q117 431 199 452 M765 458 Q858 431 953 455 M77 626 Q162 605 246 625 M756 632 Q852 609 952 628 M350 565 Q500 594 654 565" stroke-width="5"')}
-                ${detail('path', 'd="M315 400 L464 400 M541 407 L692 407 M405 528 L590 528" stroke-width="4"')}
+                ${paintable('path', 'd="M0 0 H1000 V404 Q840 378 693 404 T374 395 T0 425 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 430 Q145 394 291 421 T568 412 T1000 402 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 582 Q169 540 337 570 T671 555 T1000 577 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M186 508 H814 L754 615 Q687 668 500 680 Q313 668 248 615 Z" stroke-width="9"')}
+                ${paintable('path', 'd="M244 526 Q500 570 756 526 L721 595 Q639 632 500 640 Q361 632 279 595 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M488 508 V129 H516 V508 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M488 145 L278 438 H488 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M516 153 L744 440 H516 Z" stroke-width="7"')}
+                ${paintable('path', 'd="M290 509 L137 655 L169 681 L344 535 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M710 511 L861 658 L828 684 L655 535 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M425 181 Q500 127 575 181 L553 217 H447 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M84 220 Q126 177 176 211 Q222 176 270 224 Q292 251 273 278 H89 Q69 249 84 220 Z" stroke-width="5"')}
+                ${detail('path', 'd="M35 466 Q118 437 202 461 M763 466 Q858 438 955 460 M73 636 Q163 610 253 633 M751 642 Q855 613 956 636 M343 574 Q500 604 657 574" stroke-width="5"')}
+                ${detail('path', 'd="M311 406 H460 M544 413 H696 M402 537 H595" stroke-width="4"')}
             `)
         },
         lua: {
             name: 'Lua & Eclipse', icon: 'bi bi-moon-stars', label: 'Lua & Eclipse — luz que permanece',
             svg: scene(`
-                ${paintable('path', 'd="M0 510 Q116 458 244 489 T507 472 T762 491 T1000 455 L1000 760 L0 760 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M0 623 Q146 568 298 603 T615 587 T1000 610 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M0 693 Q170 652 334 681 T671 672 T1000 687 L1000 760 L0 760 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M699 218 C699 111 772 42 864 57 C808 90 780 144 788 205 C796 274 844 324 906 340 C824 387 717 331 699 218 Z" stroke-width="8"')}
-                ${paintable('path', 'd="M207 618 C222 553 252 494 302 451 C320 503 323 555 307 621 Z" stroke-width="6"')}
-                ${paintable('path', 'd="M236 554 C191 529 160 494 145 449 C198 466 238 492 269 525 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M291 531 C338 499 371 460 388 414 C396 469 380 523 333 565 Z" stroke-width="5"')}
-                ${paintable('path', 'd="M65 193 L85 177 L105 193 L85 209 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M530 114 L550 98 L570 114 L550 130 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M425 258 L445 242 L465 258 L445 274 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M913 434 L933 418 L953 434 L933 450 Z" stroke-width="4"')}
-                ${paintable('path', 'd="M568 376 Q608 344 648 376 Q688 344 728 376 L728 406 L568 406 Z" stroke-width="5"')}
-                ${detail('path', 'd="M767 104 Q815 144 808 204 Q802 264 850 309 M144 672 Q174 650 203 670 M374 673 Q411 648 445 669 M768 640 Q803 618 838 638" stroke-width="4"')}
+                ${paintable('path', 'd="M0 0 H1000 V497 Q827 466 666 493 T332 481 T0 515 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 516 Q130 467 252 501 T516 486 T770 505 T1000 474 L1000 760 L0 760 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M0 636 Q150 584 303 616 T620 601 T1000 621 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M0 705 Q170 664 335 692 T675 682 T1000 699 L1000 760 L0 760 Z" stroke-width="5"')}
+                ${paintable('circle', 'cx="790" cy="206" r="118" stroke-width="7"')}
+                ${paintable('circle', 'cx="838" cy="173" r="115" stroke-width="7"')}
+                ${paintable('path', 'd="M206 625 Q220 555 274 486 Q310 548 305 625 Z" stroke-width="6"')}
+                ${paintable('path', 'd="M239 558 Q190 529 151 462 Q210 482 274 526 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M290 537 Q342 501 388 430 Q392 505 333 575 Z" stroke-width="5"')}
+                ${paintable('path', 'd="M62 191 L86 173 L110 191 L86 211 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M525 112 L551 94 L577 112 L551 132 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M416 260 L444 240 L472 260 L444 281 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M910 431 L936 412 L962 431 L936 452 Z" stroke-width="4"')}
+                ${paintable('path', 'd="M557 382 Q606 344 654 382 Q703 344 751 382 L751 414 H557 Z" stroke-width="5"')}
+                ${detail('path', 'd="M791 103 Q841 143 831 205 Q823 268 877 310 M143 682 Q174 655 208 679 M370 683 Q409 651 449 677 M766 650 Q805 620 846 646" stroke-width="4"')}
             `)
         }
     };
