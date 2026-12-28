@@ -961,9 +961,19 @@ section.galeria-imersiva::before {
    ========================================== */
 .music-player {
     position: fixed;
-    bottom: 30px;
+    bottom: calc(30px + env(safe-area-inset-bottom, 0px));
     left: 30px;
-    z-index: 9999;
+    /* Abaixo do Caderno de Visitas (drawer 2000 / overlay 1999):
+       o player nunca abre por cima do caderno. */
+    z-index: 1500;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Com o Caderno aberto, o player sai de cena (sem sumir do site). */
+body:has(.guestbook-drawer.active) .music-player {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 
 .music-toggle {
@@ -1106,7 +1116,7 @@ section.galeria-imersiva::before {
 /* Responsividade do Player */
 @media screen and (max-width: 768px) {
     .music-player {
-        bottom: 15px;
+        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
         left: 15px;
     }
 
@@ -1117,7 +1127,7 @@ section.galeria-imersiva::before {
     }
 
     .music-panel {
-        width: 260px;
+        width: min(260px, calc(100vw - 30px));
         bottom: 65px;
         max-height: calc(100dvh - 88px);
         overflow-y: auto;
@@ -1156,8 +1166,8 @@ section.galeria-imersiva::before {
     }
 
     .music-panel {
-        width: 240px;
-        left: -5px;
+        width: min(240px, calc(100vw - 30px));
+        left: 0;
         padding: 15px 10px 10px;
         max-height: calc(100dvh - 80px);
     }

@@ -5,7 +5,7 @@
     position: fixed;
     right: 30px;
     bottom: 220px; /* Acima do player e do relógio */
-    z-index: 999;
+    z-index: 1500;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -272,6 +272,14 @@
 .guestbook-overlay.active {
     opacity: 1;
     pointer-events: auto;
+}
+
+/* Com o player de música aberto, o botão do Caderno sai de cena:
+   um widget por vez, nenhum por cima do outro. */
+body:has(.music-panel.open) .guestbook-trigger {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 
 @media (max-width: 500px) {
