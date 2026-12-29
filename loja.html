@@ -57,5 +57,26 @@ body{background:#0a0908;color:#f0e8d6;font-family:'Poppins',sans-serif}
 <script>
 document.getElementById('trapBtn').addEventListener('click',function(){var el=document.getElementById('trapPlayer');el.style.display=(el.style.display==='block')?'none':'block';});
 </script>
+
+<div id="v3d" style="position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;perspective:1200px">
+<button id="v3dClose" aria-label="Fechar" style="position:absolute;top:18px;right:22px;background:none;border:1px solid #e8a317;color:#e8a317;border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer">✕</button>
+<div id="v3dCard" style="width:min(80vw,380px);aspect-ratio:4/5;transform-style:preserve-3d;cursor:grab;touch-action:none;position:relative">
+<img id="v3dImg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid rgba(232,163,23,.55);box-shadow:0 40px 90px rgba(0,0,0,.8);pointer-events:none">
+<div id="v3dShine" style="position:absolute;inset:0;border-radius:18px;background:linear-gradient(115deg,transparent 30%,rgba(255,215,130,.22) 50%,transparent 70%);pointer-events:none"></div>
+</div>
+<p id="v3dName" style="color:#e8a317;letter-spacing:3px;margin-top:26px;font-size:14px"></p>
+<p style="color:#8a7f68;font-size:12px;letter-spacing:2px">ARRASTE PARA GIRAR 360°</p>
+</div>
+<script>
+(function(){var v=document.getElementById('v3d'),card=document.getElementById('v3dCard'),img=document.getElementById('v3dImg'),name=document.getElementById('v3dName'),rot=0,drag=false,lastX=0,vel=0;
+document.querySelectorAll('.card').forEach(function(c){var b=document.createElement('button');b.textContent='VER EM 3D';b.style.cssText='display:block;margin:14px auto 0;background:none;border:1px solid rgba(232,163,23,.6);color:#e8a317;padding:9px 26px;border-radius:24px;letter-spacing:3px;font-size:11px;cursor:pointer';b.onclick=function(){img.src=c.querySelector('img').src;name.textContent=c.querySelector('h2').textContent;rot=0;v.style.display='flex';};c.appendChild(b);});
+function apply(){card.style.transform='rotateY('+rot+'deg) rotateX(4deg)';}
+function loop(){if(!drag&&Math.abs(vel)>0.05){rot+=vel;vel*=0.95;apply();}requestAnimationFrame(loop);}loop();
+card.addEventListener('pointerdown',function(e){drag=true;lastX=e.clientX;vel=0;card.setPointerCapture(e.pointerId);});
+card.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientX-lastX;lastX=e.clientX;rot+=d*0.6;vel=d*0.6;apply();});
+card.addEventListener('pointerup',function(){drag=false;});
+document.getElementById('v3dClose').onclick=function(){v.style.display='none';};
+v.addEventListener('click',function(e){if(e.target===v)v.style.display='none';});})();
+</script>
 </body>
 </html>
