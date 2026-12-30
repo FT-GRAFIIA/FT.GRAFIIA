@@ -83,5 +83,21 @@ card.addEventListener('pointerup',function(){drag=false;});
 document.getElementById('v3dClose').onclick=function(){v.style.display='none';};
 v.addEventListener('click',function(e){if(e.target===v)v.style.display='none';});})();
 </script>
+
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+ var seal=document.createElement('p');
+ seal.textContent='Sob demanda · pagamento seguro · apoia causa social';
+ seal.style.cssText='color:#8a7f68;font-size:11px;letter-spacing:1px;margin:12px 0 0';
+ c.appendChild(seal);
+ var b=document.createElement('button'); b.textContent='COMPARTILHAR';
+ b.style.cssText='display:block;margin:10px auto 0;background:none;border:none;color:#8a7f68;letter-spacing:3px;font-size:11px;cursor:pointer;text-decoration:underline';
+ b.onclick=function(){var t=c.querySelector('h2').textContent;var link=c.querySelector('a[href*="umapenca"]').href;
+  var txt=t+' — FT.GRAFIIA INK. Muito além do que se vê: '+link;
+  if(navigator.share){navigator.share({title:t,text:txt,url:link});}
+  else{window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');}};
+ c.appendChild(b);
+});
+</script>
 </body>
 </html>
