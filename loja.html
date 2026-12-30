@@ -61,15 +61,20 @@ document.getElementById('trapBtn').addEventListener('click',function(){var el=do
 <div id="v3d" style="position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;perspective:1200px">
 <button id="v3dClose" aria-label="Fechar" style="position:absolute;top:18px;right:22px;background:none;border:1px solid #e8a317;color:#e8a317;border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer">✕</button>
 <div id="v3dCard" style="width:min(80vw,380px);aspect-ratio:4/5;transform-style:preserve-3d;cursor:grab;touch-action:none;position:relative">
-<img id="v3dImg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid rgba(232,163,23,.55);box-shadow:0 40px 90px rgba(0,0,0,.8);pointer-events:none">
-<div id="v3dShine" style="position:absolute;inset:0;border-radius:18px;background:linear-gradient(115deg,transparent 30%,rgba(255,215,130,.22) 50%,transparent 70%);pointer-events:none"></div>
+<img id="v3dImg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid rgba(232,163,23,.55);box-shadow:0 40px 90px rgba(0,0,0,.8);pointer-events:none;backface-visibility:hidden;-webkit-backface-visibility:hidden">
+<div id="v3dBack" style="position:absolute;inset:0;border-radius:18px;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid rgba(232,163,23,.55)"></div><div id="v3dShine" style="position:absolute;inset:0;border-radius:18px;background:linear-gradient(115deg,transparent 30%,rgba(255,215,130,.22) 50%,transparent 70%);pointer-events:none"></div>
 </div>
 <p id="v3dName" style="color:#e8a317;letter-spacing:3px;margin-top:26px;font-size:14px"></p>
 <p style="color:#8a7f68;font-size:12px;letter-spacing:2px">ARRASTE PARA GIRAR 360°</p>
 </div>
 <script>
 (function(){var v=document.getElementById('v3d'),card=document.getElementById('v3dCard'),img=document.getElementById('v3dImg'),name=document.getElementById('v3dName'),rot=0,drag=false,lastX=0,vel=0;
-document.querySelectorAll('.card').forEach(function(c){var b=document.createElement('button');b.textContent='VER EM 3D';b.style.cssText='display:block;margin:14px auto 0;background:none;border:1px solid rgba(232,163,23,.6);color:#e8a317;padding:9px 26px;border-radius:24px;letter-spacing:3px;font-size:11px;cursor:pointer';b.onclick=function(){img.src=c.querySelector('img').src;name.textContent=c.querySelector('h2').textContent;rot=0;v.style.display='flex';};c.appendChild(b);});
+document.querySelectorAll('.card').forEach(function(c){var b=document.createElement('button');b.textContent='VER EM 3D';b.style.cssText='display:block;margin:14px auto 0;background:none;border:1px solid rgba(232,163,23,.6);color:#e8a317;padding:9px 26px;border-radius:24px;letter-spacing:3px;font-size:11px;cursor:pointer';b.onclick=function(){img.src=c.querySelector('img').src;var t=c.querySelector('h2').textContent;name.textContent=t;rot=0;vel=0;var back=document.getElementById('v3dBack');
+if(t.indexOf('SALTO EM')>-1){back.style.background='#0a0a0a';back.innerHTML='<div style="color:#e8a317;font-size:54px">𓁹</div><div style="color:#8a7f68;letter-spacing:3px;font-size:11px;margin-top:10px">FRENTE · OLHO NO PEITO</div>';}
+else if(t.indexOf('ECOBAG')>-1){back.style.background='#f3ede0';back.innerHTML='<div style="color:#3a2616;font-family:serif;font-size:22px">ft.grafiia</div><div style="color:#8a7f68;letter-spacing:3px;font-size:11px;margin-top:10px">VERSO LISO · TECIDO CRU</div>';}
+else if(t.indexOf('CANECA')>-1){back.style.background='#111';back.innerHTML='<div style="color:#e8a317;font-family:serif;font-size:22px">ft.grafiia</div><div style="color:#8a7f68;letter-spacing:3px;font-size:11px;margin-top:10px">CERÂMICA · ARTE PANORÂMICA</div>';}
+else{back.style.background='#0a0a0a';back.innerHTML='<div style="color:#e8a317;font-family:serif;font-size:24px">ft.grafiia</div><div style="color:#8a7f68;letter-spacing:3px;font-size:11px;margin-top:10px">MUITO ALÉM DO QUE SE VÊ</div>';}
+apply();v.style.display='flex';};c.appendChild(b);});
 function apply(){card.style.transform='rotateY('+rot+'deg) rotateX(4deg)';}
 function loop(){if(!drag&&Math.abs(vel)>0.05){rot+=vel;vel*=0.95;apply();}requestAnimationFrame(loop);}loop();
 card.addEventListener('pointerdown',function(e){drag=true;lastX=e.clientX;vel=0;card.setPointerCapture(e.pointerId);});
