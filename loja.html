@@ -45,7 +45,15 @@ body{background:#0a0908;color:#f0e8d6;font-family:'Poppins',sans-serif}
 <div id="contempl" style="position:fixed;inset:0;background:#000;z-index:70;display:none;flex-direction:column;align-items:center;justify-content:center">
 <img id="contemplImg" alt="" style="max-width:88vw;max-height:68vh;border-radius:14px;transition:opacity 1.6s ease;box-shadow:0 30px 90px rgba(0,0,0,.9)">
 <p id="contemplName" style="color:#e8a317;letter-spacing:4px;margin-top:28px;font-size:14px;transition:opacity 1.6s ease"></p>
-<iframe id="contemplTrack" title="JANICE STFU - Drake" style="border:0;width:min(88vw,380px);height:80px;border-radius:12px;margin-top:18px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><p style="color:#5c5340;letter-spacing:3px;font-size:11px">OLHA DEVAGAR · TOQUE FORA PARA SAIR</p>
+<iframe id="contemplTrack" title="JANICE STFU - Drake" style="border:0;width:min(88vw,380px);height:80px;border-radius:12px;margin-top:18px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px;max-width:92vw">
+<button class="trk" data-t="514joG57v4yKTsfQmz7stz">JANICE STFU · DRAKE</button>
+<button class="trk" data-t="22nyEAEM29tcBRhukR089b">ICON · JADEN</button>
+<button class="trk" data-t="2IDMCaW8K2nrFOoR5UANUo">FALLEN · JADEN</button>
+<button class="trk" data-t="3a1lNhkSLSkpJE4MSHpDu9">CONGRATULATIONS · POST MALONE</button>
+</div>
+<style>.trk{background:none;border:1px solid rgba(232,163,23,.5);color:#e8a317;padding:8px 16px;border-radius:20px;letter-spacing:2px;font-size:10px;cursor:pointer}</style>
+<script>document.querySelectorAll('.trk').forEach(function(b){b.onclick=function(e){e.stopPropagation();document.getElementById('contemplTrack').src='https://open.spotify.com/embed/track/'+b.dataset.t+'?utm_source=generator&theme=0&autoplay=1';};});</script>
+<p style="color:#5c5340;letter-spacing:3px;font-size:11px">OLHA DEVAGAR · TOQUE FORA PARA SAIR</p>
 </div>
 <script>
 (function(){var cards=[].slice.call(document.querySelectorAll('.card'));var i=0,timer=null;
