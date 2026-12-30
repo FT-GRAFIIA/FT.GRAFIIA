@@ -45,16 +45,16 @@ body{background:#0a0908;color:#f0e8d6;font-family:'Poppins',sans-serif}
 <div id="contempl" style="position:fixed;inset:0;background:#000;z-index:70;display:none;flex-direction:column;align-items:center;justify-content:center">
 <img id="contemplImg" alt="" style="max-width:88vw;max-height:68vh;border-radius:14px;transition:opacity 1.6s ease;box-shadow:0 30px 90px rgba(0,0,0,.9)">
 <p id="contemplName" style="color:#e8a317;letter-spacing:4px;margin-top:28px;font-size:14px;transition:opacity 1.6s ease"></p>
-<p style="color:#5c5340;letter-spacing:3px;font-size:11px">OLHA DEVAGAR · TOQUE PARA SAIR</p>
+<iframe id="contemplTrack" title="JANICE STFU - Drake" style="border:0;width:min(88vw,380px);height:80px;border-radius:12px;margin-top:18px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><p style="color:#5c5340;letter-spacing:3px;font-size:11px">OLHA DEVAGAR · TOQUE FORA PARA SAIR</p>
 </div>
 <script>
 (function(){var cards=[].slice.call(document.querySelectorAll('.card'));var i=0,timer=null;
 var box=document.getElementById('contempl'),img=document.getElementById('contemplImg'),name=document.getElementById('contemplName');
 function show(){var c=cards[i%cards.length];img.style.opacity=0;name.style.opacity=0;
  setTimeout(function(){img.src=c.querySelector('img').src;name.textContent=c.querySelector('h2').textContent;img.style.opacity=1;name.style.opacity=1;},900);i++;}
-document.getElementById('contemplBtn').onclick=function(){box.style.display='flex';i=0;show();timer=setInterval(show,7000);
+document.getElementById('contemplBtn').onclick=function(){cards=[].slice.call(document.querySelectorAll('.card'));box.style.display='flex';i=0;show();document.getElementById('contemplTrack').src='https://open.spotify.com/embed/track/514joG57v4yKTsfQmz7stz?utm_source=generator&theme=0&autoplay=1';timer=setInterval(show,7000);
  var trap=document.getElementById('trapPlayer');if(trap)trap.style.display='block';};
-box.onclick=function(){box.style.display='none';clearInterval(timer);};})();
+box.onclick=function(e){if(e.target.id==='contemplTrack')return;box.style.display='none';clearInterval(timer);document.getElementById('contemplTrack').src='';};})();
 </script>
 <section class="produtos">
 <div class="card"><a class="foto" href="https://umapenca.com/ftgrafiia/camiseta/the-eye-530782.html" target="_blank" rel="noopener"><img src="https://umapenca.imgix.net/530782/ce3f7bd3-bd58-4770-9121-4afac0c28d00.jpg?auto=compress,format&cs=origin&q=80&fit=crop&w=800&h=1000" alt="Camiseta THE EYE" loading="lazy"></a><h2>THE EYE</h2><p>Olho dourado no peito e a frase subindo discreta pela lateral. Preta, modelagem ampla.</p><span class="preco">R$ 79,90</span><a href="https://umapenca.com/ftgrafiia/camiseta/the-eye-530782.html" target="_blank" rel="noopener">COMPRAR</a></div>
